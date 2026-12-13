@@ -1,0 +1,4 @@
+// resource.rc - the window icon Explorer, the taskbar and shortcuts show.
+#include <windows.h>
+
+IDI_ICON1 ICON "launcher.ico"

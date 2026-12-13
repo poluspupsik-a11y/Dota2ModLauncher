@@ -1,0 +1,15 @@
+# Build output
+build/
+
+# Release packages (uploaded to GitHub Releases instead)
+dist/
+
+# User data: mod library, settings, self-test report
+mods/
+launcher.ini
+selftest.log
+
+# Local editor files
+.vs/
+*.user
+*.suo
